@@ -51,7 +51,7 @@ Para visualizar la aplicación, se puede abrir el archivo `index.html` en un nav
 
 ## Autor
 
-Estudiante: [Escribe tu nombre]
+Estudiante: Ian David Riera Mendoza
 
 ## Repositorio
 
