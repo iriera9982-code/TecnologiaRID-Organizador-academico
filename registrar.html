@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario para registrar actividades académicas">
+    <title>Registrar tarea | TecnologiaRID</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>TecnologiaRID</h1>
+        <p>Organizador académico</p>
+
+        <nav aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="registrar.html" aria-current="page">Registrar tarea</a>
+            <a href="tareas.html">Mis tareas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Registrar nueva tarea</h2>
+            <p>Completa los siguientes campos para organizar tu actividad.</p>
+
+            <form id="formulario-tarea">
+
+                <div class="campo">
+                    <label for="titulo">Nombre de la tarea:</label>
+                    <input type="text" id="titulo" name="titulo" required>
+                </div>
+
+                <div class="campo">
+                    <label for="asignatura">Asignatura:</label>
+                    <input type="text" id="asignatura" name="asignatura" required>
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha de entrega:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="campo">
+                    <label for="prioridad">Prioridad:</label>
+                    <select id="prioridad" name="prioridad" required>
+                        <option value="">Selecciona una prioridad</option>
+                        <option value="Alta">Alta</option>
+                        <option value="Media">Media</option>
+                        <option value="Baja">Baja</option>
+                    </select>
+                </div>
+
+                <button type="submit">Guardar tarea</button>
+
+                <p id="mensaje" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnologiaRID - Organizador académico</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
